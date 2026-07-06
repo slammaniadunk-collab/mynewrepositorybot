@@ -1,7 +1,7 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "botnidol",
+    "username": "SERVER",
     "password": "",
     "type": "offline"
   },
@@ -29,11 +29,11 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 300,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+        "DONT FORGET TO BUY AT THE MARKET!!",
+        "SLEEP!!",
+        "If the server is offline tell the ADMIN!!"
       ]
     },
     "chat-log": true,
